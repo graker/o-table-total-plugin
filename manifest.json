@@ -1,0 +1,10 @@
+{
+	"id": "table-total",
+	"name": "Table Total",
+	"version": "0.1.0",
+	"minAppVersion": "1.0.0",
+	"description": "Live Excel-like totals for duration columns (3h40m) in markdown tables: put =sum in a cell, see the sum in rendering.",
+	"author": "Graker",
+	"authorUrl": "https://graker.ru",
+	"isDesktopOnly": false
+}

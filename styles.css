@@ -1,0 +1,8 @@
+/*
+Computed total cells (`=sum` in the source). Invisible by default;
+add a CSS rule here or in a snippet if computed cells should look different, e.g.
+
+.table-total-value {
+	color: var(--text-muted);
+}
+*/
